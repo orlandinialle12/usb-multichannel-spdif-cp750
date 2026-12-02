@@ -43,4 +43,4 @@ If you know what causes the dropouts, or you have tried a balanced AES/EBU outpu
 
 ## License
 
-Documentation, models and images: [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Hobby project, no warranty. It is not affiliated with or endorsed by the makers of the boards or components mentioned.
+Documentation, models and images: [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (credit the author, non-commercial use only, share alike). Hobby project, no warranty. It is not affiliated with or endorsed by the makers of the boards or components mentioned.
